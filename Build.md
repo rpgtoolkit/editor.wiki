@@ -20,6 +20,15 @@
 
     gradlew idea
 
+# Build Example
+
+ The following set of commands represents a full example of obtaining the latest source code, compiling the project, and running the RPG Toolkit Editor application:
+
+    git clone https://github.com/rpgtoolkit/editor.git
+    git checkout gradle
+    gradlew build
+    gradlew run
+
 # Run with Gradle
 
  Assuming the build is successful, you can run the editor application with the command:
