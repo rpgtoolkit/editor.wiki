@@ -1,3 +1,5 @@
+**NOTE:** This documentation is outdated and no longer relevant. It will be replaced in the near future.
+
 # Getting Started with NetBeans
 
 ## Prerequisites
