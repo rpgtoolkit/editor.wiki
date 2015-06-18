@@ -1,6 +1,6 @@
-# Introduction
+**NOTE:** This documentation is outdated and no longer relevant. It will be replaced in the near future.
 
-[b]NOTE:[/b] This documentation is outdated and no longer relevant. It will be replaced in the near future.
+# Introduction
 
 This document assumes you have rudimentary knowledge of the Gradle build system. It is recommended you have a basic understanding of Gradle, dependency management, and building Java applications. You can learn more about Gradle here: http://gradle.org/docs/current/userguide/userguide_single.html.
 
