@@ -4,6 +4,6 @@ This project uses [Apache Maven 3.3.x](http://maven.apache.org/). Maven is **req
 
 # Style Guidelines
 
-This project uses the [Google Java Style Guidelines](https://google-styleguide.googlecode.com/svn-history/r130/trunk/javaguide.html) with no exceptions. The column limit must be between 80 - 100 inclusive as specified by the guidelines.
+[Google Java Style Guidelines](https://google-styleguide.googlecode.com/svn-history/r130/trunk/javaguide.html)
 
-Code that does not meet the guidelines will be rejected.
+ - The column limit must be no longer than 100 mono-spaced glyphs
