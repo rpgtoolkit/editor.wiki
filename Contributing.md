@@ -1,30 +1,9 @@
-**NOTE:** This documentation is outdated and no longer relevant. It will be replaced in the near future.
+# Build
 
-# Getting Started with NetBeans
+This project uses [Apache Maven 3.3.x](http://maven.apache.org/). You **must** install Maven to build this project; some development tools have built-in support for Maven.
 
-## Prerequisites
+# Style Guidelines
 
- - Ensure the **Gradle** plugin is installed.
+This project uses the [Google Java Style Guidelines](https://google-styleguide.googlecode.com/svn-history/r130/trunk/javaguide.html) with no exceptions. The column limit must be between 80 - 100 inclusive as specified by the guidelines.
 
-## Clone the Project
-
- - Choose Team > Git > Clone...
- - Fill in **Repository URL** 
-     - https://github.com/rpgtoolkit/editor.git
- - Click **Next >**
- - Click **Select None**
- - Check the **gradle** remote branch
- - Click **Next >**
- - Fill in **Parent Directory**
- - Fill in **Clone Name**
-     - (eg. tk4-editor)
- - Click **Finish**
- - Click **Close** (Clone Completed dialog)
-
-## Open the Project
-
- - Choose File > Open Project...
- - Navigate to the destination where you cloned the project
- - Choose the gradle project
-     - Should be named after the **Clone Name** used in the previous step
- - Click **Open Project**
+Code that does not meet the guidelines will be rejected.
